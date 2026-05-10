@@ -1,0 +1,11 @@
+{
+  "name": "by",
+  "version": "1.0.0",
+  "description": "BlueYonder development skills for Open Access automation, Playwright helpers, and UAT frameworks.",
+  "author": {
+    "name": "SeayMonster",
+    "url": "https://github.com/SeayMonster"
+  },
+  "homepage": "https://github.com/SeayMonster/BY-Skills",
+  "license": "MIT"
+}
